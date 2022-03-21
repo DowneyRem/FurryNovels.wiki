@@ -7,8 +7,7 @@
 - 为想转移社交圈子的兽兽，增加一个转移的理由  
 
 ## 相关链接
-Telegram 频道 [@FurryNovels](https://t.me/FurryNovels)   
-[Mega Drive](https://mega.nz/folder/mRoExRzT#g4wNKjLrpZWKOKCTHbV3AA) 
+Telegram 频道 [@FurryNovels](https://t.me/FurryNovels) & [Mega Drive](https://mega.nz/folder/mRoExRzT#g4wNKjLrpZWKOKCTHbV3AA) 
 
 ## 支持并加入我们
 0. 使用 Telegram 
